@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Management System</h1>
+
+      <!-- Student Form -->
+      <form id="studentForm">
+        <input type="number" id="id" placeholder="Student ID" required />
+
+        <input type="text" id="name" placeholder="Student Name" required />
+
+        <input type="number" id="age" placeholder="Age" required />
+
+        <input type="text" id="city" placeholder="City" required />
+
+        <input
+          type="number"
+          id="mark1"
+          placeholder="Subject 1 Marks"
+          min="0"
+          max="100"
+          required
+        />
+
+        <input
+          type="number"
+          id="mark2"
+          placeholder="Subject 2 Marks"
+          min="0"
+          max="100"
+          required
+        />
+
+        <input
+          type="number"
+          id="mark3"
+          placeholder="Subject 3 Marks"
+          min="0"
+          max="100"
+          required
+        />
+
+        <button type="submit">Add Student</button>
+      </form>
+
+      <!-- Student Table -->
+      <h2>Student Records</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Total</th>
+            <th>Average</th>
+            <th>Grade</th>
+
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody id="studentTable"></tbody>
+      </table>
+
+      <h2 id="totalStudents"></h2>
+      <h2 id="classTotal"></h2>
+    </div>
+
+    <script src="./javascript.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+Part 1: do...while Loop
+Beginner
+No.	Program	                Task
+1	Number Printing	        Print numbers from 1 to 10 using do...while.
+2	Reverse Numbers	        Print numbers from 10 to 1.
+3	Sum Calculator	        Calculate the sum of numbers from 1 to 50.
+4	Multiplication Table	Take a number and print its table from 1 to 10.
+
+Part 2: Practical Programs
+Intermediate
+No.	Program	            Task
+5	Guessing Game	    Generate a random number and ask the user to guess it.
+6	Password Checker	Allow the user 3 attempts to enter the correct password.
+7	Star Pattern	    Print a triangle using nested loops.
+8	Prime Number	    Check whether a number is prime or not.
+9	Palindrome Number	Check whether a number is a palindrome.
+
+Part 3: Final Challenge
+Advanced Challenge
+Program 10: Menu-Driven Calculator
+Create a calculator using switch and do...while.
+
+Requirements:
+1. Display the following menu:
+   - 1. Addition
+   - 2. Subtraction
+   - 3. Multiplication
+   - 4. Division
+   - 5. Exit
+2. Ask the user to enter their choice.
+3. Take two numbers from the user.
+4. Perform the selected operation using switch.
+5. Use do...while to repeat the calculator until the user selects Exit.
+6. Handle division by zero.

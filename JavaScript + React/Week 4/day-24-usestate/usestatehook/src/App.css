@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+.app {
+  width: min(900px, 92%);
+  margin: 32px auto;
+  text-align: center;
+}
+
+.app > h1 {
+  margin-bottom: 8px;
+  color: #1f2937;
+}
+
+.count {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.card {
+  margin: 20px 0;
+  padding: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h1,
+.card h2,
+.card h3 {
+  margin: 8px 0;
+}
+
+.color-card {
+  color: #111827;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+input {
+  padding: 9px;
+  margin: 8px;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+ul {
+  max-width: 400px;
+  margin: 12px auto;
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 6px 0;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.registration-card {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 380px;
+  margin: 12px auto;
+}
+
+.registration-form input {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+.registration-form button {
+  margin-top: 8px;
+}

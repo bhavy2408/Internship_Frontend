@@ -1,0 +1,77 @@
+Task 1 – Student Information (Arrow Function)
+
+Requirements:
+1. Create an arrow function displayStudent().
+2. Accept student name and age.
+3. Display student information.
+4. Return the information.
+
+
+Task 2 – Student Introduction (Template Literals)
+
+Requirements:
+1. Create variables for name, age and city.
+2. Display all information using template literals.
+3. Calculate and display age after 5 years.
+
+
+Task 3 – Employee Details (Destructuring)
+
+Requirements:
+1. Create an employee object.
+2. Properties: name, age, salary, department.
+3. Extract all properties using object destructuring.
+4. Display each property.
+
+
+Practice Level 2
+Task 4 – Shopping Cart (Spread Operator)
+
+Requirements:
+1. Create an array of 5 product prices.
+2. Create another array with 3 additional prices.
+3. Merge both arrays using spread.
+4. Display all prices.
+5. Calculate the total price.
+
+
+Task 5 – Calculate Marks (Rest Operator)
+
+Requirements:
+1. Create a function calculateMarks().
+2. Accept multiple subject marks using rest.
+3. Calculate total marks using reduce().
+4. Calculate average marks.
+5. Display the result.
+
+
+Task 6 – Student Registration (let and const)
+
+Requirements:
+1. Create a student name using const.
+2. Create student age using let.
+3. Update student age.
+4. Create a block using {}.
+5. Declare let and const inside the block.
+6. Understand their scope.
+
+
+Challenge – Level 3
+Task 7 – Employee Management System
+
+Create an employee management system using ES6.
+
+Requirements:
+1. Create an array of 5 employee objects.
+2. Each employee should have:
+   - id
+   - name
+   - age
+   - salary
+   - department
+3. Use forEach() to display employees.
+4. Use destructuring to extract employee details.
+5. Use arrow functions to calculate salary.
+6. Use spread to add a new employee.
+7. Use rest to calculate total salaries.
+8. Use template literals to display employee information.

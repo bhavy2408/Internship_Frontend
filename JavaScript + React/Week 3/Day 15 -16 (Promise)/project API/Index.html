@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Promise E-Commerce Project</title>
+
+    <link rel="stylesheet" href="./Style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Promise Store Dashboard</h1>
+        <p>JavaScript Asynchronous Project</p>
+    </header>
+
+    <main>
+
+        <button id="loadBtn">Load All Data</button>
+
+        <p id="message">Click the button to load data.</p>
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <h2 id="studentCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Products</h3>
+                <h2 id="productCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Employees</h3>
+                <h2 id="employeeCount">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <h2 id="orderCount">0</h2>
+            </div>
+
+        </section>
+
+        <h2>Product List</h2>
+        <section id="productList" class="products"></section>
+
+        <h2>Student List</h2>
+        <section id="studentList"></section>
+
+        <h2>Employee List</h2>
+        <section id="employeeList"></section>
+
+        <h2>Order List</h2>
+        <section id="orderCount"></section>
+
+        <h2 id="totalValue">Total Product Value: ₹0</h2>
+
+    </main>
+
+    <script src="./Script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+No.	Task
+1	Create two numbers and perform addition.
+2	Perform subtraction, multiplication, and division.
+3	Find the remainder using the modulus (%) operator.
+4	Calculate the square of a number using **.
+5	Use increment (++) and decrement (--) operators.
+6	Practice assignment operators (+=, -=, *=, /=).
+7	Compare two numbers using >, <, and ===.
+8	Check whether two values are equal using == and ===.
+9	Check whether a person is eligible to vote (age >= 18).
+10	Use AND (&&) to check two conditions.
+11	Use OR (\|\|) to check multiple conditions.
+12	Use NOT (!) to reverse a Boolean value.

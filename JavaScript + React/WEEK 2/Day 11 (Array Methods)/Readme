@@ -1,0 +1,292 @@
+# JavaScript Day 11 – Array Methods
+
+## 📚 Overview
+
+This project covers six important JavaScript array methods through practical exercises.
+
+**Topics Covered:**
+1. `forEach()`
+2. `map()`
+3. `filter()`
+4. `find()`
+5. `reduce()`
+6. `sort()`
+
+---
+
+## 1. forEach() – Student Names
+
+**Objective:** Perform an operation on every student in an array.
+
+### Requirements
+- Display all student names.
+- Display names in uppercase.
+- Calculate the total number of students.
+
+### Example
+```javascript
+const students = ["Bhavy", "Meet", "Harsh", "Shubham", "Om"];
+
+students.forEach((student) => {
+    console.log(student);
+});
+
+students.forEach((student) => {
+    console.log(student.toUpperCase());
+});
+
+console.log("Total Students:", students.length);
+```
+
+**Concepts:** `forEach()`, `toUpperCase()`, `length`.
+
+---
+
+## 2. map() – Number Transformation
+
+**Objective:** Create new arrays by transforming existing array elements.
+
+### Requirements
+- Multiply every number by 2.
+- Add 10 to every number.
+- Calculate the square of every number.
+
+### Example
+```javascript
+const numbers = [1, 2, 3, 4, 5];
+
+const double = numbers.map(num => num * 2);
+const add10 = numbers.map(num => num + 10);
+const square = numbers.map(num => num ** 2);
+
+console.log(double);
+console.log(add10);
+console.log(square);
+```
+
+**Output:**
+```text
+[2, 4, 6, 8, 10]
+[11, 12, 13, 14, 15]
+[1, 4, 9, 16, 25]
+```
+
+**Concepts:** `map()`, arrow functions, exponentiation operator (`**`).
+
+---
+
+## 3. filter() – Student Results
+
+**Objective:** Filter students based on their marks.
+
+### Requirements
+- Display students who passed (marks >= 50).
+- Display students who scored more than 75.
+- Display students who failed (marks < 50).
+
+### Example
+```javascript
+const students = [
+    { name: "Bhavy", marks: 85 },
+    { name: "Rahul", marks: 35 },
+    { name: "Meet", marks: 75 },
+    { name: "Parth", marks: 90 },
+    { name: "Dev", marks: 40 }
+];
+
+const pass = students.filter(student => student.marks >= 50);
+const more75 = students.filter(student => student.marks > 75);
+const fail = students.filter(student => student.marks < 50);
+
+console.log(pass);
+console.log(more75);
+console.log(fail);
+```
+
+**Concepts:** `filter()`, comparison operators, object properties.
+
+---
+
+## 4. find() – Find Student
+
+**Objective:** Find the first element that matches a condition.
+
+### Requirements
+- Find the student named Meet.
+- Find the first student who scored more than 80.
+- Find a student named Amit.
+
+### Example
+```javascript
+const students = [
+    { name: "Bhavy", marks: 85 },
+    { name: "Rahul", marks: 35 },
+    { name: "Meet", marks: 75 },
+    { name: "Parth", marks: 90 },
+    { name: "Dev", marks: 40 }
+];
+
+const findMeet = students.find(student => student.name === "Meet");
+
+const score80 = students.find(student => student.marks > 80);
+
+const result = students.find(student => student.name === "Amit");
+
+console.log(findMeet);
+console.log(score80);
+console.log(result);
+```
+
+**Output for Amit:**
+```text
+undefined
+```
+
+**Concepts:** `find()`, strict equality (`===`), `undefined`.
+
+---
+
+## 5. reduce() – Shopping Cart
+
+**Objective:** Calculate totals from array elements.
+
+### Requirements
+- Create an array of five product prices.
+- Calculate the total price.
+- Calculate the total quantity.
+- Calculate the total cart value.
+
+### Example
+```javascript
+const prices = [100, 200, 300, 400, 500];
+
+const totalPrice = prices.reduce((sum, num) => {
+    return sum + num;
+}, 0);
+
+const cart = [
+    { product: "Laptop", price: 50000, quantity: 1 },
+    { product: "Mouse", price: 500, quantity: 2 },
+    { product: "Keyboard", price: 1000, quantity: 1 }
+];
+
+const totalQuantity = cart.reduce((total, item) => {
+    return total + item.quantity;
+}, 0);
+
+const totalCartValue = cart.reduce((total, item) => {
+    return total + item.price * item.quantity;
+}, 0);
+
+console.log("Total Price:", totalPrice);
+console.log("Total Quantity:", totalQuantity);
+console.log("Total Cart Value:", totalCartValue);
+```
+
+**Output:**
+```text
+Total Price: 1500
+Total Quantity: 4
+Total Cart Value: 52000
+```
+
+**Concepts:** `reduce()`, accumulator, current value, initial value.
+
+---
+
+## 6. sort() – Sorting
+
+**Objective:** Arrange array elements in a specific order.
+
+### Requirements
+- Sort numbers in ascending order.
+- Sort numbers in descending order.
+- Sort student names alphabetically.
+- Sort products by price (low to high).
+- Sort students by marks (high to low).
+
+### Example
+```javascript
+const numbers = [23, 56, 89, 75, 45];
+
+// Ascending order
+const ascending = [...numbers].sort((a, b) => a - b);
+
+// Descending order
+const descending = [...numbers].sort((a, b) => b - a);
+
+console.log(ascending);
+console.log(descending);
+```
+
+### Sort Products
+```javascript
+const products = [
+    { name: "Laptop", price: 50000 },
+    { name: "Mouse", price: 500 },
+    { name: "Keyboard", price: 1000 },
+    { name: "Monitor", price: 12000 },
+    { name: "Headphones", price: 2000 }
+];
+
+products.sort((a, b) => a.price - b.price);
+
+console.log(products);
+```
+
+### Sort Students
+```javascript
+const students = [
+    { name: "Bhavy", marks: 85 },
+    { name: "Rahul", marks: 45 },
+    { name: "Meet", marks: 95 },
+    { name: "Parth", marks: 75 },
+    { name: "Dev", marks: 60 }
+];
+
+students.sort((a, b) => b.marks - a.marks);
+
+console.log(students);
+```
+
+**Concepts:** `sort()`, comparison functions, ascending and descending order.
+
+---
+
+## 📖 Array Methods – Quick Revision
+
+| Method | Purpose | Return |
+|---|---|---|
+| `forEach()` | Execute for every element | undefined |
+| `map()` | Transform elements | New array |
+| `filter()` | Select matching elements | New array |
+| `find()` | Find first matching element | Element or undefined |
+| `reduce()` | Calculate a single result | Single value |
+| `sort()` | Arrange elements | Sorted array |
+
+---
+
+## ⚠️ Important Learning Notes
+
+1. Use `students.length` to get the total number of students. `student.length` inside `forEach()` gives the length of each name.
+2. Use `student.marks > 75` when the requirement says more than 75, not `>= 75`.
+3. Use `student.marks < 50` for failed students when passing marks are 50.
+4. Use `student.marks > 80` when the requirement says more than 80.
+5. Avoid naming a variable `Number`; use `numbers` instead.
+6. `sort()` changes the original array. Use `[...numbers].sort()` to preserve it.
+
+---
+
+## 🎯 Learning Outcome
+
+After completing these exercises, I can:
+- Display and process array elements.
+- Transform arrays using `map()`.
+- Filter data using conditions.
+- Search for elements using `find()`.
+- Calculate totals using `reduce()`.
+- Sort numbers, names, and objects using `sort()`.
+
+**Learning Path:** JavaScript Fundamentals → Objects → Arrays → Array Methods → DOM → Asynchronous JavaScript → React.
+
+**Status:** Day 11 – Array Methods Practice

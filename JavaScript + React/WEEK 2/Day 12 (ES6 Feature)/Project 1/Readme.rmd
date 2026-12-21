@@ -1,0 +1,12 @@
+Project: Student Management System
+* Project Features
+1. Add student information.
+2. Display all student records.
+3. Calculate total and average marks.
+4. Calculate grade.
+5. Add new students using the spread operator.
+6. Extract student information using destructuring.
+7. Use arrow functions for calculations.
+8. Use template literals for reports.
+9. Use rest parameters for multiple subject marks.
+10. Use let and const for variable management.

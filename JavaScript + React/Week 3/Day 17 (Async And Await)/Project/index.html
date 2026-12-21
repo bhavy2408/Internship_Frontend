@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#111827">
+    <title>People Directory</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="People Directory home"><span class="brand-mark">P</span><span>people<span class="brand-light">.space</span></span></a>
+            <span class="topbar-note"><span class="live-dot"></span> Directory overview</span>
+        </header>
+
+        <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">YOUR COMMUNITY, AT A GLANCE</p>
+                <h1>Good people.<br><span>Easy to find.</span></h1>
+                <p class="hero-description">A little space to get to know everyone in your directory.</p>
+            </div>
+            <div class="hero-art" aria-hidden="true"><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span><span class="spark">✳</span><span class="hero-emoji">👋</span><span class="mini-tag">Nice to meet you!</span></div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon" aria-hidden="true">✦</div>
+                <div><h3>People in your directory</h3><h2><span id="totalUsers">0</span><small> people</small></h2></div>
+                <span class="stat-caption">All in one friendly place</span>
+            </div>
+        </section>
+
+        <section class="user-section">
+
+            <div class="section-header">
+                <div><p class="eyebrow">THE GOOD FOLKS</p><h2>Meet the community</h2></div>
+
+                <div class="tools"><label class="search-box"><span aria-hidden="true">⌕</span><input type="search" id="searchInput" placeholder="Search by name or email..." aria-label="Search users by name or email"></label><button id="refreshBtn"><span aria-hidden="true">↻</span> Refresh</button></div>
+            </div>
+
+            <p id="loading">Loading users...</p>
+
+            <p id="error"></p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>City</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="userTable">
+                    </tbody>
+                </table>
+            </div>
+
+            <p id="emptyMessage"></p>
+
+        </section>
+        </main>
+        <footer>Made for better introductions <span>✦</span></footer>
+
+    </div>
+
+    <script src="./Script.js"></script>
+</body>
+</html>

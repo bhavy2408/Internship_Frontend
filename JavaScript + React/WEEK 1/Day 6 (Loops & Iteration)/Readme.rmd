@@ -1,0 +1,21 @@
+
+No.	Task	                Requirement
+1	Number                  Printing Print 1 to 100 using for loop.
+2	Reverse Printing	    Print 100 to 1.
+3	Even Numbers	        Print even numbers from 1 to 50.
+4	Odd Numbers	            Print odd numbers from 1 to 50.
+5	Multiplication Table	Print the table of any number.
+6	Sum of Numbers	        Calculate sum from 1 to 100.
+7	Factorial	            Calculate factorial of a number.
+8	While Loop	            Print 1 to 20 using while.
+9	break	                Stop the loop when number reaches 10.
+10	continue	            Skip number 5 while printing 1 to 10.
+
+
+Day 6 Challenge: Multiplication Table Generator
+
+Requirements:
+1. Take a number from the user.
+2. Print its multiplication table from 1 to 10.
+3. Use a for loop.
+4. Display the result properly.

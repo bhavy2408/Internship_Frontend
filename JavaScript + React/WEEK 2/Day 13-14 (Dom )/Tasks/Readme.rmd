@@ -1,0 +1,57 @@
+Beginner Level
+Task 1 – Change Heading
+
+Requirements:
+1. Create an HTML heading.
+2. Select it using getElementById().
+3. Change its text using innerText.
+4. Change its color using style.color.
+
+
+Task 2 – Background Color Changer
+
+Requirements:
+1. Create three buttons: Red, Green and Blue.
+2. Use click events.
+3. Change the page background according to the clicked button.
+
+
+Task 3 – Live Text Preview
+
+Requirements:
+1. Create an input field.
+2. Display the entered text inside a paragraph.
+3. Use the input event.
+4. Display a message if the input is empty.
+
+
+Day 14 – DOM Events
+Intermediate Level
+Task 4 – Character Counter
+
+Requirements:
+1. Create a textarea.
+2. Count the entered characters.
+3. Display the total character count.
+4. Set a maximum limit of 100 characters.
+5. Display remaining characters.
+
+
+Task 5 – Password Show/Hide
+
+Requirements:
+1. Create a password input.
+2. Create a Show/Hide button.
+3. On clicking Show, display the password.
+4. On clicking Hide, hide the password.
+
+
+Task 6 – Dynamic Student List
+
+Requirements:
+1. Create an input for student names.
+2. Create an Add Student button.
+3. Add students dynamically using createElement().
+4. Display all student names.
+5. Add a Delete button for each student.
+6. Remove students using remove().

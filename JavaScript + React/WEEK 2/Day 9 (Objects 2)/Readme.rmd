@@ -1,0 +1,52 @@
+Task 1 – Student Object
+
+Create a student object with:
+- Personal information
+- Address as a nested object
+- Education as a nested object
+- displayDetails() method
+
+
+Task 2 – Calculator Object
+Requirements:
+
+Create a calculator object with four methods:
+- add(a, b) – Addition
+- subtract(a, b) – Subtraction
+- multiply(a, b) – Multiplication
+- divide(a, b) – Division
+Also handle division by zero.
+
+
+
+Task 3 – Bank Account Management
+Requirements:
+
+Create a bankAccount object with:
+- Account holder
+- Account number
+- Balance
+- Nested account details (account type and branch)
+Create these methods:
+1. deposit(amount)
+2. withdraw(amount)
+3. checkBalance()
+4. displayDetails()
+Conditions:
+- Deposit amount must be greater than zero.
+- Withdrawal must not exceed the available balance.
+- Use this to access object properties.
+
+
+Task 4 – Product Management
+Requirements:
+
+Create a product object with:
+- Product name
+- Price
+- Category
+- Nested seller details (seller name, city)
+Create these methods:
+1. updatePrice(newPrice)
+2. calculateDiscount(discountPercentage)
+3. displayDetails()

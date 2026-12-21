@@ -1,0 +1,51 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap');
+
+html {
+  min-height: 100%;
+  background: #f5f7ff;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Manrope', 'Segoe UI', sans-serif;
+  color: #18233f;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(124, 102, 255, 0.16), transparent 24rem),
+    radial-gradient(circle at 88% 32%, rgba(68, 204, 224, 0.15), transparent 22rem),
+    radial-gradient(circle at 50% 100%, rgba(236, 93, 203, 0.10), transparent 28rem),
+    linear-gradient(135deg, #f8f9ff 0%, #f2f6ff 50%, #fbf5ff 100%);
+  background-attachment: fixed;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  filter: blur(18px);
+  opacity: 0.25;
+  animation: ambientFloat 8s ease-in-out infinite alternate;
+}
+
+body::before {
+  left: -70px;
+  top: 18%;
+  background: #7463ff;
+}
+
+body::after {
+  right: -60px;
+  bottom: 12%;
+  background: #ec5dcb;
+  animation-delay: -4s;
+}
+
+@keyframes ambientFloat {
+  to { transform: translateY(30px) scale(1.12); }
+}
